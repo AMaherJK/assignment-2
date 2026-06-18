@@ -1,0 +1,351 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2 {
+    color: #101828
+}
+
+p {
+    color: #4a5565;
+}
+
+.aligner {
+    width: 60%;
+    margin: auto;
+    padding: 3% 0;
+
+}
+
+.heroSection {
+    background-color: #f9fafb;
+    width: 100%;
+    text-align: left;
+}
+
+.heroSectionContent {
+    float: left;
+    width: 60%;
+    padding-right: 10%;
+}
+
+
+
+.heroSectionContent h1 {
+    font-size: 60px;
+    margin-top: 0;
+}
+
+p {
+    font-size: 20px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+.heroSection img {
+    width: 40%;
+    border-radius: 30px;
+}
+
+button {
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.startBtn {
+    color: white;
+    background-color: black;
+}
+
+.learnBtn {
+    color: #101828;
+    background-color: white;
+    border: 1px #d1d5dc solid;
+}
+
+.clearFix {
+    clear: both;
+}
+
+.sectionTitle {
+    text-align: center;
+    width: 70%;
+    margin: auto;
+}
+
+.reasonCards {
+    min-height: max-content;
+    /* background-color: orange; */
+    padding: 10px 0;
+}
+
+.card {
+    float: left;
+    width: 33%;
+    padding: 10px;
+    height: 100%;
+
+}
+
+.singleCard {
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: center;
+    aspect-ratio: 1.10;
+}
+
+.blueCard {
+    background-color: #dbeafe;
+}
+
+.greenCard {
+    background-color: #d0fae5;
+}
+
+.purpleCard {
+    background-color: #f3e8ff;
+}
+
+.blueIcon {
+    background-color: #fff;
+    border: 20px #155dfc solid;
+    border-radius: 25px;
+    width: 64px;
+    height: 64px;
+    margin: auto;
+}
+
+.greenIcon {
+    background-color: #fff;
+    border: 25px #009966 solid;
+    border-radius: 30px;
+    width: 64px;
+    height: 64px;
+    margin: auto;
+}
+
+.purpleIcon {
+    background-color: #fff;
+    border: 20px #9810fa solid;
+    border-radius: 25px;
+    width: 64px;
+    height: 64px;
+    margin: auto;
+}
+
+.prosSection {
+    width: 100%;
+    text-align: left;
+    background-color: #fff;
+}
+
+.prosSection h3 {
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.prosSection h4 {
+    font-size: 20px;
+    margin: 0;
+    padding: 0 0 8px 0;
+
+}
+
+.prosSection p {
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.prosSection img {
+    width: 50%;
+    border-radius: 20px;
+}
+
+.prosSection .prosContent {
+    width: 50%;
+    float: right;
+    padding: 0 20px;
+}
+
+.singlePro {
+    margin-top: 16px;
+    border-left: 4px solid black;
+    padding-left: 20px;
+}
+
+.testimonials {
+    background-color: #f9fafb;
+}
+
+.userInfoCard {
+    text-align: left;
+}
+
+.userInfoCard img {
+    width: 64px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 16px;
+}
+
+.userInfoCard h4 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.userInfoCard p {
+    font-size: 100%;
+    margin: 0;
+}
+
+.statsCard {
+    background-color: #f1f5f9;
+    color: #000;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+
+.statPoint {
+    float: left;
+    width: 25%;
+}
+
+.statPoint h3 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.statPoint span {
+    color: #515d6e;
+}
+
+.formSection {
+    background-color: #fff;
+}
+
+.form {
+    background-color: #f9fafb;
+    width: 70%;
+    margin: auto;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.form input,
+.form textarea,
+.form select {
+    padding: 16px 24px;
+    border-radius: 5px;
+    border: 1px #7c7d7d solid;
+    width: 100%;
+    font-size: 18px;
+    background-color: #f9fafb;
+    color: #7c7d7d;
+    resize: none;
+}
+
+.form label {
+    color: #364153;
+    font-size: 18px;
+}
+
+.form .firstName {
+    float: left;
+    padding-right: 5px;
+    width: 50%;
+}
+
+.form .lastName {
+    float: left;
+    padding-right: 5px;
+    width: 50%;
+}
+
+.form button {
+    background-color: #000;
+    color: #fff;
+    width: 100%;
+}
+
+.formRow {
+    margin-bottom: 18px;
+}
+
+.form p {
+    font-size: 14px;
+    text-align: center;
+    margin: auto;
+}
+
+.footer {
+    background-color: #101828;
+    color: #f9fafb;
+
+}
+
+.footer p,
+.footer a,
+.footer span {
+    color: #99a1af;
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer li {
+    margin: 0 0 24px 0;
+}
+
+.footerItem {
+    float: left;
+    padding: 10px;
+}
+
+.mainFooter {
+    width: 60%;
+}
+.quickLinks{
+    width: 20%;
+}
+.contactInfo {
+    width: 20%;
+}
+
+.footerSection1 {
+    border-bottom: 2px #99a1af solid;
+    padding-bottom: 5px;
+}
+
+.footerSection2 p {
+    float: left;
+}
+
+.disclouserLinks {
+    float: right;
+    padding: 20px 0;
+}
+
+.disclouserLinks a {
+    padding: 0 0 0 20px;
+}
